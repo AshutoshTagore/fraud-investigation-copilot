@@ -1,0 +1,5 @@
+# Core copilot: standard library only, nothing to install.
+# Only for the optional API in app.py:
+fastapi
+uvicorn
+streamlit

@@ -1,0 +1,41 @@
+alert_id,method,unsupported_claims,usefulness_1_5,latency_s,notes
+TXN009,agent,0,4,0.0004,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN009,one_shot,1,3,0.0002,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN031,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN031,one_shot,1,3,0.0001,"label=fraud; action=Allow transaction, no action needed; correct=False; token_cost=0"
+TXN050,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN050,one_shot,1,3,0.0001,"label=fraud; action=Allow transaction, no action needed; correct=False; token_cost=0"
+TXN069,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN069,one_shot,1,3,0.0001,"label=fraud; action=Allow transaction, no action needed; correct=False; token_cost=0"
+TXN091,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN091,one_shot,1,3,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN111,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN111,one_shot,1,3,0.0001,"label=fraud; action=Allow transaction, no action needed; correct=False; token_cost=0"
+TXN131,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN131,one_shot,1,3,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN152,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN152,one_shot,1,3,0.0001,"label=fraud; action=Allow transaction, no action needed; correct=False; token_cost=0"
+TXN171,agent,0,4,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN171,one_shot,1,3,0.0001,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN191,agent,0,4,0.0002,label=fraud; action=Hold transaction and escalate for manual review; correct=True; token_cost=0
+TXN191,one_shot,1,3,0.0001,"label=fraud; action=Allow transaction, no action needed; correct=False; token_cost=0"
+TXN001,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN001,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN002,agent,0,4,0.0001,label=normal; action=Hold transaction and escalate for manual review; correct=False; token_cost=0
+TXN002,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN003,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN003,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN004,agent,0,4,0.0001,"label=normal; action=Flag for monitoring, allow with step-up verification; correct=True; token_cost=0"
+TXN004,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN005,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN005,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN006,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN006,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN007,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN007,one_shot,0,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN008,agent,0,4,0.0001,"label=normal; action=Flag for monitoring, allow with step-up verification; correct=True; token_cost=0"
+TXN008,one_shot,1,3,0.0002,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN010,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN010,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN011,agent,0,4,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
+TXN011,one_shot,1,3,0.0001,"label=normal; action=Allow transaction, no action needed; correct=True; token_cost=0"
